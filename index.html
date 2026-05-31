@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaClean - Sistema de Lavanderia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex h-screen overflow-hidden">
+
+    <aside class="w-64 bg-white border-r border-slate-200 flex flex-col justify-between hidden md:flex">
+        <div class="p-6">
+            <div class="flex items-center gap-3 text-cyan-600 font-bold text-xl tracking-wide mb-8">
+                <i class="fa-solid fa-droplet text-2xl"></i>
+                <span>AquaClean</span>
+            </div>
+            <nav class="space-y-1">
+                <a href="#" class="flex items-center gap-3 px-4 py-3 bg-cyan-50 text-cyan-600 rounded-xl font-medium transition">
+                    <i class="fa-solid fa-chart-pie"></i> Dashboard
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-50 hover:text-slate-800 rounded-xl font-medium transition">
+                    <i class="fa-solid fa-basket-shopping"></i> Novos Pedidos
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-50 hover:text-slate-800 rounded-xl font-medium transition">
+                    <i class="fa-solid fa-spinner"></i> Em Processo
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-50 hover:text-slate-800 rounded-xl font-medium transition">
+                    <i class="fa-solid fa-users"></i> Clientes
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-50 hover:text-slate-800 rounded-xl font-medium transition">
+                    <i class="fa-solid fa-gears"></i> Configurações
+                </a>
+            </nav>
+        </div>
+        <div class="p-6 border-t border-slate-100 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-cyan-600 flex items-center justify-center text-white font-bold">
+                OP
+            </div>
+            <div>
+                <p class="text-sm font-semibold text-slate-700">Operador 01</p>
+                <p class="text-xs text-slate-400">Painel de Controle</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="flex-1 flex flex-col overflow-y-auto">
+        
+        <header class="bg-white border-b border-slate-200 h-16 flex items-center justify-between px-8 shrink-0">
+            <h1 class="text-xl font-bold text-slate-800">Visão Geral</h1>
+            <div class="flex items-center gap-4">
+                <button class="relative p-2 text-slate-400 hover:text-slate-600 transition">
+                    <i class="fa-solid fa-bell text-lg"></i>
+                    <span class="absolute top-1 right-1 w-2 h-2 bg-rose-500 rounded-full"></span>
+                </button>
+                <div class="text-sm font-medium text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">
+                    <i class="fa-regular fa-calendar mr-1"></i> Hoje, 30 Mai
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 space-y-8 max-w-7xl w-full mx-auto">
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-slate-400 mb-1">Caixa do Dia</p>
+                        <h3 class="text-2xl font-bold text-slate-800">R$ 1.240,50</h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-dollar-sign"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-slate-400 mb-1">Pedidos Ativos</p>
+                        <h3 class="text-2xl font-bold text-slate-800">18</h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-arrows-spin animate-spin-slow"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-slate-400 mb-1">Prontos p/ Retirada</p>
+                        <h3 class="text-2xl font-bold text-slate-800">7</h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-slate-400 mb-1">Novos Clientes (Mês)</p>
+                        <h3 class="text-2xl font-bold text-slate-800">+42</h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm h-fit">
+                    <h2 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-plus-circle text-cyan-600"></i> Dar Entrada em Pedido
+                    </h2>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1">Cliente</label>
+                            <input type="text" placeholder="Nome completo do cliente" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-cyan-500 transition text-sm bg-slate-50">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1">Telefone</label>
+                            <input type="text" placeholder="(11) 99999-9999" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-cyan-500 transition text-sm bg-slate-50">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1">Tipo de Serviço</label>
+                                <select class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-cyan-500 transition text-sm bg-slate-50">
+                                    <option>Por Quilo (KG)</option>
+                                    <option>Peça Individual</option>
+                                    <option>Tapetes/Edredom</option>
+                                    <option>Apenas Passar</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1">Qtd / Peso</label>
+                                <input type="text" placeholder="Ex: 4.5kg" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-cyan-500 transition text-sm bg-slate-50">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1">Observações</label>
+                            <textarea placeholder="Ex: Cuidado com botões, remover mancha de vinho..." rows="2" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:border-cyan-500 transition text-sm bg-slate-50"></textarea>
+                        </div>
+                        <button type="button" class="w-full py-3 bg-cyan-600 hover:bg-cyan-700 text-white rounded-xl font-semibold shadow-md shadow-cyan-100 transition mt-2">
+                            Gerar Ordem de Serviço
+                        </button>
+                    </form>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm lg:col-span-2 flex flex-col justify-between">
+                    <div>
+                        <div class="p-6 border-b border-slate-100 flex justify-between items-center">
+                            <h2 class="text-lg font-bold text-slate-800">Acompanhamento em Tempo Real</h2>
+                            <span class="text-xs font-medium text-slate-400">Atualizado agora</span>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-slate-50 text-slate-400 text-xs font-bold uppercase tracking-wider border-b border-slate-100">
+                                        <th class="px-6 py-4">ID</th>
+                                        <th class="px-6 py-4">Cliente</th>
+                                        <th class="px-6 py-4">Serviço</th>
+                                        <th class="px-6 py-4">Status</th>
+                                        <th class="px-6 py-4 text-right">Ações</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-100 text-sm font-medium text-slate-600">
+                                    <tr class="hover:bg-slate-50/80 transition">
+                                        <td class="px-6 py-4 text-cyan-600 font-bold">#1024</td>
+                                        <td class="px-6 py-4">
+                                            <div class="font-semibold text-slate-800">Mariana Silva</div>
+                                            <div class="text-xs text-slate-400">(11) 98888-1122</div>
+                                        </td>
+                                        <td class="px-6 py-4">5.0 kg (Lavar/Passar)</td>
+                                        <td class="px-6 py-4">
+                                            <span class="px-2.5 py-1 text-xs font-semibold rounded-full bg-amber-50 text-amber-600 border border-amber-100">
+                                                <i class="fa-solid fa-spinner animate-spin mr-1"></i> Lavando
+                                            </span>
+                                        </td>
+                                        <td class="px-6 py-4 text-right space-x-2">
+                                            <button class="p-2 text-slate-400 hover:text-cyan-600 transition" title="Avançar Status"><i class="fa-solid fa-arrow-right-long"></i></button>
+                                            <button class="p-2 text-slate-400 hover:text-slate-600 transition" title="Ver Detalhes"><i class="fa-solid fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition">
+                                        <td class="px-6 py-4 text-cyan-600 font-bold">#1023</td>
+                                        <td class="px-6 py-4">
+                                            <div class="font-semibold text-slate-800">Carlos Eduardo</div>
+                                            <div class="text-xs text-slate-400">(11) 97777-3344</div>
+                                        </td>
+                                        <td class="px-6 py-4">Terno 3 Peças</td>
+                                        <td class="px-6 py-4">
+                                            <span class="px-2.5 py-1 text-xs font-semibold rounded-full bg-blue-50 text-blue-600 border border-blue-100">
+                                                <i class="fa-solid fa-shirt mr-1"></i> Passando
+                                            </span>
+                                        </td>
+                                        <td class="px-6 py-4 text-right space-x-2">
+                                            <button class="p-2 text-slate-400 hover:text-cyan-600 transition" title="Avançar Status"><i class="fa-solid fa-arrow-right-long"></i></button>
+                                            <button class="p-2 text-slate-400 hover:text-slate-600 transition" title="Ver Detalhes"><i class="fa-solid fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50/80 transition">
+                                        <td class="px-6 py-4 text-cyan-600 font-bold">#1022</td>
+                                        <td class="px-6 py-4">
+                                            <div class="font-semibold text-slate-800">Ana Beatriz</div>
+                                            <div class="text-xs text-slate-400">(11) 96666-5566</div>
+                                        </td>
+                                        <td class="px-6 py-4">Edredom King</td>
+                                        <td class="px-6 py-4">
+                                            <span class="px-2.5 py-1 text-xs font-semibold rounded-full bg-emerald-50 text-emerald-600 border border-emerald-100">
+                                                <i class="fa-solid fa-circle-check mr-1"></i> Pronto
+                                            </span>
+                                        </td>
+                                        <td class="px-6 py-4 text-right space-x-2">
+                                            <button class="p-2 text-slate-400 hover:text-emerald-600 transition" title="Entregar e Finalizar"><i class="fa-solid fa-box-open"></i></button>
+                                            <button class="p-2 text-slate-400 hover:text-slate-600 transition" title="Ver Detalhes"><i class="fa-solid fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-50 border-t border-slate-100 text-center rounded-b-2xl">
+                        <a href="#" class="text-xs font-bold text-cyan-600 hover:text-cyan-700 uppercase tracking-wider">Ver Todos os Pedidos</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                <h2 class="text-lg font-bold text-slate-800 mb-4">Tabela de Serviços & Valores Rápidos</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="p-4 border border-slate-100 rounded-xl bg-slate-50/50">
+                        <div class="text-xs font-bold text-slate-400 uppercase">Lavar & Secar (KG)</div>
+                        <div class="text-xl font-bold text-slate-700 mt-1">R$ 14,90 <span class="text-xs font-normal text-slate-400">/kg</span></div>
+                    </div>
+                    <div class="p-4 border border-slate-100 rounded-xl bg-slate-50/50">
+                        <div class="text-xs font-bold text-slate-400 uppercase">Apenas Passar (KG)</div>
+                        <div class="text-xl font-bold text-slate-700 mt-1">R$ 9,00 <span class="text-xs font-normal text-slate-400">/kg</span></div>
+                    </div>
+                    <div class="p-4 border border-slate-100 rounded-xl bg-slate-50/50">
+                        <div class="text-xs font-bold text-slate-400 uppercase">Edredom Casal</div>
+                        <div class="text-xl font-bold text-slate-700 mt-1">R$ 45,00 <span class="text-xs font-normal text-slate-400">/unid</span></div>
+                    </div>
+                    <div class="p-4 border border-slate-100 rounded-xl bg-slate-50/50">
+                        <div class="text-xs font-bold text-slate-400 uppercase">Peça Delicada (Terno)</div>
+                        <div class="text-xl font-bold text-slate-700 mt-1">R$ 35,00 <span class="text-xs font-normal text-slate-400">/unid</span></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <style>
+        .animate-spin-slow {
+            animation: spin 3s linear infinite;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</body>
+</html>
